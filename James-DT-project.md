@@ -1,12 +1,69 @@
 # The Brief
 ## context
-Kekule Games has asked me to make a renderer for their game platform. This platform allows python programmers to compete against each other in a chess like game.
-### about the game. from their website
-The Kekule Game of Life
-Imagine a board game. It is played on a board of 100 x 100 squares. There are two players, red and blue. Each starts with a token, of their colour, in some random square on the board. Each token has a certain strength. The initial tokens are given a strength of 1.0. In each turn of the game, both play-ers get to decide what to do with each of their tokens. They can:
-Hold the token where it is. This increases its strength by 0.1.
-Move the token to an adjacent square. The token’s strength remains unchanged.
-Split the token into two smaller tokens. The original token remains on its square with its strength di-vided by 2. The new token, with the other half of the strength, splits off into an adjacent square.
-If two tokens of the same colour move into a square, their strengths are added into a single token of that colour. After each round, the board is assessed. If tokens of different colours occupy the same square, the one with the greatest strength prevails and the other is removed. The game continues until there is only one player left, i.e., the losing player has no more tokens on the board.
-And now for the fun bit: the number of tokens grows rapidly with time. After a few hundred moves you may have several thousand tokens, each with a different strength, and you need to decide what to do with each one. Oh, and by the way, you get at most 7 seconds to decide what to do with all of your tokens. Impossible? Not so.
-And now for the important bit: Players of the Kekule Game of Life never play the game; rather, they write software that plays their game for them on a virtual board. They each write a piece of computer code, written in the language python, that, given the state of the board by the controller program, decides what to do with each of their ‘tokens’. Players on the Kekule Game platform up-load their code where it plays matches against other player’s code, day and night. Winning or losing matches moves players up or down leaderboards withing leagues.
+Kekule Games has asked me to make a renderer for their game platform. This platform allows python programmers to compete against each other in a board game, however this board game is unlike any other as a human **never** plays the game instead they write a python program to play their strategy for them. 
+
+The games are played as a tournament with prizes for the top players within a leaderboard and league system. these tournaments are called matches in which 2 players play 11 rounds against each other . A round is played in turns. A turn is defined as the process of receiving the board, making decisions about each of a players tokens, and returning those decisions to the controller program. A round finishes when 1 of 3 things happen:
+1. A player wins by being the only colour left on the board.
+2. 2000 turns have occured in this case which ever player has the most accumulative strength wins.
+3. The round has been running for 1 hour.
+
+##Where I come in
+These Match's output a huge amount of data in the following data structure.
+
+`match-xxx
+--game_id.log
+--player1_username.log
+--player2_username.log
+--game_id.gamelog`
+
+the last log file in this list (game_id.gamelog) contains an output of the board at each turn in a python list format.
+this might be the first turns output in the file `[(46, 98, 1.1, 'R', 0), (98, 88, 1.1, 'B', 1)]` this is a list of tuples with each tuple being a "token" following is the format of these tuples `(x coord, y coord, strength, player colour, block id)`
+these lists get **a lot** more complex as the round goes on below is an example list after approx 20 turns
+`[(45, 98, 0.8, 'R', 5), (46, 97, 0.8, 'R', 2), (46, 98, 0.8, 'R', 0), (46, 99, 0.8, 'R', 8), (47, 96, 0.8, 'R', 9), (47, 97, 0.8, 'R', 11), (47, 98, 1.6, 'R', 12), (97, 87, 2.0, 'B', 13), (98, 88, 1.0, 'B', 1), (99, 87, 1.0, 'B', 7)]`
+
+this output file is for all 11 rounds so in order to separate out games a separating line has been added in the format of `game = round number` see below
+`
+game = 0
+[(46, 98, 1.1, 'R', 0), (98, 88, 1.1, 'B', 1)]
+[(46, 98, 1.2, 'R', 0), (98, 88, 1.2, 'B', 1)]
+[(46, 98, 1.3, 'R', 0), (98, 88, 1.3, 'B', 1)]
+[(46, 98, 1.4, 'R', 0), (98, 88, 1.4, 'B', 1)]
+[(46, 98, 1.5, 'R', 0), (98, 88, 1.5, 'B', 1)]
+[(46, 97, 0.8, 'R', 2), (46, 98, 0.8, 'R', 0), (98, 88, 1.6, 'B', 1)]
+...
+game = 1
+[(87, 26, 1.1, 'B', 1), (88, 51, 1.1, 'R', 0)]
+[(87, 26, 1.2, 'B', 1), (88, 51, 1.2, 'R', 0)]
+[(87, 26, 1.3, 'B', 1), (88, 51, 1.3, 'R', 0)]
+[(87, 26, 1.4, 'B', 1), (88, 51, 1.4, 'R', 0)]
+...
+`
+
+## the programs purpose
+The program needs to get these log files from an S3 bucket on AWS (Amazon Web Services) and then turn them into a visual representation of the board at each turn.
+
+I have been provided with some examples of their old scripts output. see below
+//TODO add example board picture
+they want me to make this in an oblique view. see below
+//TODO add oblique view
+
+## nitty gritty
+They have provided me with a list of inputs and desired outputs, listed below
+### Inputs
+* Game ID as a cmd line arg
+* Round ID as a cmd line arg
+* AWS credentials as a env var
+* Kekule Games API credentials as env var
+### Outputs
+* update the matchs status in their DB (Via a provided API)
+* an MP4 file of the specified round. saved locally
+* above MP4 file uploaded to S3
+
+
+
+## MVP (Minimum Viable Product) requirements
+* Pull logs from S3
+* 
+
+
+
