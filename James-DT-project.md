@@ -49,7 +49,7 @@ game = 1
 The program will need to be able to handle this
 
 ## the programs purpose
-The program needs to get these log files from an S3 bucket on AWS (Amazon Web Services) and then turn them into a visual representation of the board at each turn.
+The program needs to get these log files from an S3 bucket on AWS (Amazon Web Services) and then turn them into a visual representation of the board at each turn and then export to an MP4 file.
 
 I have been provided with some examples of their old scripts output. see below
 //TODO add example board picture
@@ -91,7 +91,7 @@ Since the data should always be correct these checks should not be needed but st
 * When receiving the game id check the ID is valid. This can be done using Kekule Games' API
 * Check / Handle. file paths with in S3. this can be done with Pythons try except
 * Check that x, y coords in the tuple list are between 0 and 100
-* verify that S3 has uploaded the final file. this can be done vias
+* verify that S3 has uploaded the final file. this can be done via the AWS S3 API
 
 
 
