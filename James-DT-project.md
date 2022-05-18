@@ -2,6 +2,9 @@
 ## context
 Kekule Games has asked me to make a renderer for their game platform. This platform allows python programmers to compete against each other in a board game, however this board game is unlike any other as a human **never** plays the game instead they write a python program to play their strategy for them. 
 
+## About the Game
+The kekule Games Game of life is played on a board consisting of 100 by 100 squares. At the beginning of the Match players are given a "Token" with a strength of 1.0. On a players turn they are able to choose what they want to do with this Token either moving it, splitting or staying where they are. The aim of the game is to crush your player into oblivion by jumping into the same square as your opponents token with a higher strength then they have
+
 The Kekule Games platform operates as a ongoing tournament beginning at the start of a month and ending at the end of the month. during the month players will play at least 2 Matches every 24 hours with a match taking a max of 11 hours. these matches are then ranked and the players placed on a leaderboard with prizes being paid at the end of the month to the top players.
 
 # Namiculture
