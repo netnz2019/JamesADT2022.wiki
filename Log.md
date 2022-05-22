@@ -1,4 +1,4 @@
-Project log
+# Project log
 
 9/05/22 Writing Brief
 > I wrote up the brief see the wiki page
@@ -9,3 +9,30 @@ Project log
 
 16/05/22 Created flowchart of program processes
 >![Flowchart](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/renderer%20flow%20chart.jpg)
+
+Date 16 - 22 May
+***
+## What I did (programming)
+In this sprint I set up the initial data loading and checking systems within the code I also partly added the code needed to manage the secrets and env vars that the program works with as well as this I added error checking and handling as I went along. I began to program the code that actually turns the inputted data file into an image.
+
+![test.png](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/test1.png)
+example image from drawing code so far.
+
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj1.png)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm1.png)
+Commits
+
+## Testing
+I tested the following
+* Command line input constraints
+* Round ID validation
+* Pulling logs from S3  
+All of the above are now working I had to play around a little with the command line constraints to get them to work how I want
+
+## Bug Fixes
+* Warnings.warn throwing error
+> I solved this by removing the raise in front of warning.warn. I had written the line like this `raise warnings.warn(...` all i had to do to fix this bug was remove raise so the line looks like this `warnings.warn(...` 
+* Turn class was not updating turn number automatically
+> I solved this by adding () after where I was initializing the Turn class as before I only had `a = Turn` it should have been `a = Turn()`
