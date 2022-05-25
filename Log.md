@@ -29,6 +29,7 @@ I tested the following
 * Command line input constraints
 * Round ID validation
 * Pulling logs from S3  
+* x, y coords checking. x, y coordinates should always be between 0 and 100 (exclusive). in order to test this I ran some boundary tests of the numbers -1, 0, 1 and 98, 99, 100 as well as a few randomly chosen ones throughout  
 All of the above are now working I had to play around a little with the command line constraints to get them to work how I want
 
 ## Bug Fixes
