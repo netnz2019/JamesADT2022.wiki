@@ -37,3 +37,27 @@ All of the above are now working I had to play around a little with the command 
 > I solved this by removing the raise in front of warning.warn. I had written the line like this `raise warnings.warn(...` all i had to do to fix this bug was remove raise so the line looks like this `warnings.warn(...` 
 * Turn class was not updating turn number automatically
 > I solved this by adding () after where I was initializing the Turn class as before I only had `a = Turn` it should have been `a = Turn()`
+
+Date 23 - 29 May
+***
+## What I did (programming)
+In this sprint I added most of the code to generate the images and then convert them to a video
+
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj2.PNG)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm2.PNG)
+Commits
+
+## Testing
+I tested the following
+* Command line args
+* image generating
+* Pushing Videos to S3  
+* video composing  
+All of these things actually worked first time (Put that in the record books!) apart form the video making as I ways using the wrong codec the customer was not able to use it. this was an easy fix after figuring out what needed to be done.
+
+## Stakeholder meeting
+we discussed how the project was going and operating and the stakeholder was happy with that.  
+we also discussed adding some extra features. here are my notes
+![notes](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/p2.jpg)
