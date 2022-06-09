@@ -51,13 +51,12 @@ Commits
 
 ## Testing
 I tested the following
-* Command line args
-* image generating
-* Pushing Videos to S3  
-* video composing  
-All of these things actually worked first time (Put that in the record books!) apart form the video making as I ways using the wrong codec the customer was not able to use it. this was an easy fix after figuring out what needed to be done.
+* Command line args - are being received and checked correctly
+* image generating - the images are being made and saved successfully
+* Pushing Videos to S3  - the video is being pushed to the right s3 bucket correctly.
+* video composing -  I ways using the wrong codec so the customer was not able to use it. this was an easy fix after figuring out what needed to be done.
 
 ## Stakeholder meeting
 we discussed how the project was going and operating and the stakeholder was happy with that.  
-we also discussed adding some extra features. here are my notes
+we also discussed adding some extra features. here are my notes on where the extra features should go and what they do
 ![notes](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/p2.jpg)
