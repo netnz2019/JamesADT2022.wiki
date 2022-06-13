@@ -60,3 +60,17 @@ I tested the following
 we discussed how the project was going and operating and the stakeholder was happy with that.  
 we also discussed adding some extra features. here are my notes on where the extra features should go and what they do
 ![notes](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/p2.jpg)
+
+
+Date 30 May - 12 JUne
+***
+## What I did
+Not a lot of progress was made in this timeframe due to other external factors however I did have a stakeholder meeting in which we discussed the video output in more depth
+
+
+## Stakeholder meeting
+see last week's notes for photo of the render. I had provided the stakeholder an initial output and he had asked me to add a few graphs being a total strength graph, "kill" counter, histogram of token strength, and a token counter.  
+The total strength graph should show the cumulative strength of a players tokens on the board. this graph should crupple into itself as more data is given.  
+The kill counter should show the total amount of tokens "crushed" by each player's tokens.  
+The histogram should be a bar graph that shows a count of the amount of tokens with x strength on each turn.  
+The token counter should simply show how many tokens are on the board.
