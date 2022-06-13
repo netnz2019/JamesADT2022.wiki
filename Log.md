@@ -62,7 +62,7 @@ we also discussed adding some extra features. here are my notes on where the ext
 ![notes](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/p2.jpg)
 
 
-Date 30 May - 12 JUne
+Date 30 May - 12 June
 ***
 ## What I did
 Not a lot of progress was made in this timeframe due to other external factors however I did have a stakeholder meeting in which we discussed the video output in more depth
