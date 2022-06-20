@@ -74,3 +74,15 @@ The total strength graph should show the cumulative strength of a players tokens
 The kill counter should show the total amount of tokens "crushed" by each player's tokens.  
 The histogram should be a bar graph that shows a count of the amount of tokens with x strength on each turn.  
 The token counter should simply show how many tokens are on the board.
+
+Date 13 June - 19 June
+***
+## What I did
+Once again not a lot of progress was made however I did add a base to the board which I am going to show to my stakeholder to see if he wants it adjusted
+
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj3.PNG)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm3.PNG)
+Commits
+
