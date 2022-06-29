@@ -86,3 +86,24 @@ Project screen
 ![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm3.PNG)
 Commits
 
+Date 20 - 26 June
+***
+## What I did (programming)
+# Stakeholder improvement below!  
+This week I added all of the extra data graphs and keys around the board. I also changed the token representation to be 3d **which is a stakeholder requested improvement** from the original flat design. I am going to show the current board output to the stakeholder to see if they want anything adjusted. I also need to discuss with them about the player colours in the top right hand corner instead of a "kill counter" since I decided not to put the counter in there as It has no relevance to the game and otherwise you can't tell which colour each player is. See below for an example board
+
+![board](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/355.png)
+Example Board
+
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj4.PNG)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm4.PNG)
+Commits
+
+## Testing
+I tested the following
+* Total strength graph - tested with different match's and with the maximum amount of data it will receive to make sure it will automatically scale as turns are added  
+* token strength histogram - tested with different match's to ensure it can handle several different token strengths. I did have an issue where eg. there are 1000 tokens at strength 1.5 and 2 are at 5 where you cannot tell how many tokens with strength 5 are there because the scale becomes too big. to fix this I changed the y axis to a logarithmic scale.  
+* token counter  - checked that the number displayed is correct by pausing the execution of the script and check the length of the token list. it was accurate.  
+* player identifier - checked using the Kekule Games API that the players were being correctly coloured as they would have been when the game server was running. it was correct.  
