@@ -107,3 +107,4 @@ I tested the following
 * token strength histogram - tested with different match's to ensure it can handle several different token strengths. I did have an issue where eg. there are 1000 tokens at strength 1.5 and 2 are at 5 where you cannot tell how many tokens with strength 5 are there because the scale becomes too big. to fix this I changed the y axis to a logarithmic scale.  
 * token counter  - checked that the number displayed is correct by pausing the execution of the script and check the length of the token list. it was accurate.  
 * player identifier - checked using the Kekule Games API that the players were being correctly coloured as they would have been when the game server was running. it was correct.  
+
