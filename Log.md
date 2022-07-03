@@ -108,3 +108,22 @@ I tested the following
 * token counter  - checked that the number displayed is correct by pausing the execution of the script and check the length of the token list. it was accurate.  
 * player identifier - checked using the Kekule Games API that the players were being correctly coloured as they would have been when the game server was running. it was correct.  
 
+
+Date 27 June - 4 July
+***
+## What I did (programming)
+# Stakeholder improvement below!  
+This week I added the option to render the board in a "dark mode". I also showed my stakeholder the board and **he suggested that I remove the border from the plots around the board in order to make them larger.** I have yet to implement that but will be investigating and implementing in my next commit.
+
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj5.PNG)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm5.PNG)
+Commits
+
+## Testing
+I tested the following
+* Dark mode rendering - tested by enabling and disabling dark mode using the --dark command line flag. I did this to make sure that the colours all changed into and out of dark mode correctly which they did.
+* Speed changes - tested by using the command line flag --speed x with x being the speed in %. I tested it with several different speeds to ensure it would be sped up and slowed down correctly.  
+ 
+
