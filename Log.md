@@ -145,4 +145,15 @@ Date 11 July - 24 July
 ***
 School holidays no progress made
 
+Date 25 July - 7 Aug
+***
+I am collating 2 weeks into one as not much programming progress has been made.  
+In the past 2 weeks I fixed one cosmetic error that my **Stakeholder** pointed out to me which was that there seemed to be 101 squares instead of 100. I have now fixed this issue simply by reducing the number of lines made at the start of the program. All the other progress was on relevant implications and tidying of the log.
+
+Nothing has changed on my project board in the last 2 weeks
+![project](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/proj6.PNG)
+Project screen
+
+![commits](https://github.com/netnz2019/JamesADT2022/blob/main/wiki%20files/comm7.PNG)
+Commits
 
