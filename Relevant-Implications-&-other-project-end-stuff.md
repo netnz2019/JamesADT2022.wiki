@@ -31,4 +31,17 @@ I made my program aesthetic by:
 
 The above points appear to be quite effective in making the output aesthetically pleasing. I think the most consequential action in the above list is the base on the board. I feel it really helps to make everything in the video feel bold and strong. The base also helps to draw your eyes directly to the board.
 
-sustainability and future proofing
+sustainability and future proofing is the idea that something should last and work into the future as things change.
+
+I made my program future proof by:
+* Commenting my code
+* Using well maintained libraries'
+* Using library's instead of manual API calls
+* Designing with a LTS version of Linux in mind for deployment
+
+I think the above will be effective at making my code future proof and sustainable because code commenting will make it easy for someone else to understand and update in the future. Using library's means instead of needing to update every API call when a new version is released the library can just be updated.
+
+functionality is the practicality and or the usefulness of a thing in this case a program. It is imperative the functionality of this program be practical and reliable especially since this program will run unsupervised on a remote machine most of the time.
+
+I have made my program functional by:
+* not over complicating input variables
