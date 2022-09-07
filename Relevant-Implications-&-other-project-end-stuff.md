@@ -45,3 +45,7 @@ functionality is the practicality and or the usefulness of a thing in this case 
 
 I have made my program functional by:
 * not over complicating input variables
+
+
+## Final walkthrough
+[click here](https://drive.google.com/file/d/1Zq5gKlTHRndYY3hUjtLDuMYOnr7Ou87V/view?usp=sharing)
